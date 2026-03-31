@@ -1,0 +1,98 @@
+/* Variáveis de cor para reutilização */
+:root {
+    --cor-fundo-menu: rgb(255, 222, 206);
+    --cor-texto-menu: rgb(255, 150, 180);
+    --cor-texto-menu-visitado: rgb(255, 155, 137);
+    --cor-texto-menu-hover: rgb(219, 125, 125);
+    --cor-texto-menu-ativo: rgb(207, 113, 113);
+    --cor-texto-principal: rgb(214, 162, 162);
+    --cor-texto-artigo: rgb(253, 201, 201);
+    --cor-tabela: rgb(255, 155, 137);
+    --cor-borda-menu: rgb(255, 255, 255);
+}
+
+/* Layout geral */
+body {
+    background-image: url("../Imagens/Cute PC Wallpapers.jpg");
+    background-repeat: repeat;
+    background-size: 100%;
+    font-family: 'Pacifico', cursive;
+    color: var(--cor-texto-principal);
+}
+
+main {
+    background-color: rgba(0, 0, 0, 0.616);
+    padding: 5px 40px;
+    margin-top: 1%;
+    border-radius: 10px;
+}
+
+.logo, .manchete, .headline, .video {
+    margin: 0;
+    text-align: center;
+}
+
+.robo {
+    margin: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Tipografia */
+article {
+    text-align: center;
+    font-family: cursive;
+    font-style: normal;
+    font-size: 20px;
+    color: var(--cor-texto-artigo);
+}
+
+/* Tabelas */
+.robo table {
+    font-family: cursive;
+    background-color: var(--cor-fundo-menu);
+    border-radius: 10px;
+    padding: 10px;
+    margin: auto;
+}
+
+th, td {
+    color: var(--cor-tabela);
+}
+
+/* Menu */
+#menu ul {
+    padding: 0;
+    margin: 0;
+    background-color: var(--cor-fundo-menu);
+    list-style: circle;
+}
+
+#menu ul li {
+    display: inline;
+}
+
+#menu ul li a {
+    padding: 2px 10px;
+    display: inline-block;
+    background-color: var(--cor-fundo-menu);
+    color: black;
+    text-decoration: none;
+    border-bottom: 3px solid var(--cor-borda-menu);
+}
+
+#menu a:link {
+    color: var(--cor-texto-menu);
+}
+
+#menu a:visited {
+    color: var(--cor-texto-menu-visitado);
+}
+
+#menu a:hover {
+    color: var(--cor-texto-menu-hover);
+}
+
+#menu a:active {
+    color: var(--cor-texto-menu-ativo);
+}

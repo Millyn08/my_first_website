@@ -1,6 +1,6 @@
 /* Variáveis de cor para reutilização */
 :root {
-    --cor-fundo-menu: rgb(255, 222, 206);
+    --cor-fundo: rgb(255, 222, 206);
     --cor-texto-menu: rgb(255, 150, 180);
     --cor-texto-menu-visitado: rgb(255, 155, 137);
     --cor-texto-menu-hover: rgb(219, 125, 125);
@@ -22,12 +22,12 @@ body {
 
 main {
     background-color: rgba(0, 0, 0, 0.616);
-    padding: 5px 40px;
     margin-top: 1%;
+    padding: 5px 40px;
     border-radius: 10px;
 }
 
-.logo, .manchete, .headline, .video {
+.centered {
     margin: 0;
     text-align: center;
 }
@@ -38,34 +38,12 @@ main {
     width: 100%;
 }
 
-/* Tipografia */
-article {
-    text-align: center;
-    font-family: cursive;
-    font-style: normal;
-    font-size: 20px;
-    color: var(--cor-texto-artigo);
-}
-
-/* Tabelas */
-.robo table {
-    font-family: cursive;
-    background-color: var(--cor-fundo-menu);
-    border-radius: 10px;
-    padding: 10px;
-    margin: auto;
-}
-
-th, td {
-    color: var(--cor-tabela);
-}
-
 /* Menu */
 #menu ul {
-    padding: 0;
-    margin: 0;
-    background-color: var(--cor-fundo-menu);
+    background-color: var(--cor-fundo);
     list-style: circle;
+    margin: 0;
+    padding: 0;
 }
 
 #menu ul li {
@@ -73,12 +51,11 @@ th, td {
 }
 
 #menu ul li a {
-    padding: 2px 10px;
-    display: inline-block;
-    background-color: var(--cor-fundo-menu);
-    color: black;
-    text-decoration: none;
+    background-color: var(--cor-fundo);
     border-bottom: 3px solid var(--cor-borda-menu);
+    display: inline-block;
+    padding: 2px 10px;
+    text-decoration: none;
 }
 
 #menu a:link {
@@ -95,4 +72,32 @@ th, td {
 
 #menu a:active {
     color: var(--cor-texto-menu-ativo);
+}
+
+/* Tipografia */
+article {
+    color: var(--cor-texto-artigo);
+    font-family: cursive;
+    font-size: 20px;
+    font-style: normal;
+    text-align: center;
+}
+
+/* Tabelas */
+.robo table {
+    background-color: var(--cor-fundo);
+    border-radius: 10px;
+    font-family: cursive;
+    margin: auto;
+    padding: 10px;
+}
+
+th, td {
+    color: var(--cor-tabela);
+}
+
+/* Vídeo */
+.video video {
+    height: 240px;
+    width: 320px;
 }

@@ -84,18 +84,29 @@ article {
 }
 
 /* Tabelas */
-.robo table {
+.robo_table {
     background-color: var(--cor-fundo);
     border-radius: 10px;
     font-family: cursive;
     margin: auto;
     padding: 10px;
+    width: 20%;
+    height:15%;
+    text-align: center;
+    border-collapse:collapse;
+    color: var(--cor-tabela);
+    box-sizing: border-box;
+    table-layout: fixed;
+    
 }
 
 th, td {
     color: var(--cor-tabela);
+    text-align: center;
+    border: 1px solid var(--cor-tabela);
+    padding: 4px; /* em vez de padding-left */
+    word-wrap: break-word;;
 }
-
 /* Vídeo */
 .video video {
     height: 240px;
@@ -112,8 +123,17 @@ figure {
 figure figcaption {
     opacity: 0;
     transition: opacity 0.3s ease;
+    text-align: center;
 }
 
 figure:hover figcaption {
     opacity: 1;
+}
+
+.mesa {
+    text-align: center;
+    padding-right: 50px;
+}
+.titulo {
+    font-family: 'Sour Gummy';
 }

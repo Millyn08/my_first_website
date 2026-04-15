@@ -1,13 +1,14 @@
 /* Variáveis de cor para reutilização */
 :root {
     --cor-fundo: rgb(255, 222, 206);
-    --cor-texto-menu: rgb(255, 150, 180);
-    --cor-texto-menu-visitado: rgb(255, 155, 137);
-    --cor-texto-menu-hover: rgb(219, 125, 125);
+    --cor-texto-menu: rgb(223, 113, 128);
+    --cor-texto-menu-visitado: rgb(211, 98, 113);
+    --cor-texto-menu-hover: rgb(150, 48, 62);
     --cor-texto-menu-ativo: rgb(207, 113, 113);
-    --cor-texto-principal: rgb(214, 162, 162);
+    --cor-texto-principal: rgb(199, 97, 97);
+    --cor-texto-secundario:rgb(233, 154, 154);
     --cor-texto-artigo: rgb(253, 201, 201);
-    --cor-tabela: rgb(255, 155, 137);
+    --cor-tabela:rgb(199, 97, 97);
     --cor-borda-menu: rgb(255, 255, 255);
 }
 
@@ -25,6 +26,14 @@ main {
     margin-top: 1%;
     padding: 5px 40px;
     border-radius: 10px;
+}
+
+.destaque {
+    color: var(--cor-texto-secundario);
+}
+
+h2 {
+    color: var(--cor-texto-principal);
 }
 
 .centered {

@@ -52,26 +52,50 @@ body {
     background-attachment: fixed;
     font-family: 'Pacifico', cursive;
     color: var(--cor-texto-principal);
+    margin: 0;
+    min-height: 100vh;
+    line-height: 1.6;
 }
 
 main {
-    background-color: rgba(255, 208, 185, 0.8);
-    padding: 5px 40px;
-    border-radius: 10px;
+    background-color: rgba(255, 233, 225, 0.88);
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px 40px 50px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(161, 78, 80, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+header {
+    padding-top: 70px;
+}
+
+.picture {
+    margin: 0;
 }
 
 .picture img {
-    margin-top: 40px;
-    width: 300px;
-    height: 300px;
+    margin-top: 10px;
+    width: min(80vw, 400px);
+    height: auto;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    filter: drop-shadow(0 8px 18px rgba(203, 126, 136, 0.4));
 }
 
 .container {
-    background-color: var(--cor-fundo-menu);
-    border-radius: 10px;
-    width: 500px;
-    margin: auto;
-    margin-top: 30px;
+    background-color: rgba(255, 255, 255, 0.28);
+    border: 2px solid rgba(211, 98, 113, 0.25);
+    border-radius: 18px;
+    width: min(90%, 560px);
+    margin: 18px auto 0;
+    padding: 18px 24px;
+    font-family: 'Sour Gummy', cursive;
+    font-size: 20px;
+    box-shadow: 0 6px 18px rgba(211, 98, 113, 0.08);
 }
 
 .destaque {
@@ -98,43 +122,47 @@ h2 {
 
 /* Menu */
 #menu ul {
-    background-color: var(--cor-fundo-menu);
+    background-color: rgba(255, 222, 206, 0.95);
     margin: 0;
-    padding: 10px 0;
+    padding: 12px 18px;
     position: fixed;
-    top: 5px;
+    top: 12px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 1000;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: center;
     align-items: center;
-    border-radius: 10px;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
+    gap: 14px;
+    border-radius: 18px;
+    width: min(90vw, 760px);
+    box-shadow: 0 8px 20px rgba(191, 93, 103, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
 #menu ul li {
     display: inline;
-    flex: 1;
+    list-style: none;
     text-align: center;
 }
 
 #menu ul li a {
-    background-color: var(--cor-fundo-menu);
+    background-color: transparent;
     display: inline-block;
-    padding: 2px 10px;
+    padding: 8px 16px;
     text-decoration: none;
+    font-size: 18px;
+    border-radius: 12px;
+    transition: 0.25s ease;
 }
 
 #menu a {
     color: var(--cor-texto-menu-visitado);
 }
 
-
 #menu a:hover {
     color: var(--cor-texto-menu-hover);
+    background-color: rgba(255, 255, 255, 0.45);
 }
 
 #menu a:active {
@@ -148,53 +176,69 @@ article {
     font-size: 20px;
     font-style: normal;
     text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    padding: 20px 18px;
+    margin-top: 30px;
+}
+
+article h2 {
+    margin-top: 0;
 }
 
 /* Tabelas */
 .robo_table {
-    background-color: var(--cor-fundo-menu);
-    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border-radius: 18px;
     font-family: cursive;
-    margin: auto;
-    padding: 10px;
-    width: 20%;
-    height: 15%;
+    margin: 35px auto 0;
+    padding: 20px 18px;
+    width: min(90%, 560px);
     text-align: center;
     border-collapse: collapse;
     color: var(--cor-tabela);
     box-sizing: border-box;
     table-layout: fixed;
-
+    box-shadow: 0 8px 20px rgba(211, 98, 113, 0.08);
 }
 
 th,
 td {
     color: var(--cor-tabela);
-    text-align: center;
-    border: 1px solid var(--cor-tabela);
-    padding: 4px;
-    /* em vez de padding-left */
+    text-align: cent
+    ,er;
+    border: 1px solid rgba(199, 97, 97, 0.65);
+    padding: 8px 10px;
     word-wrap: break-word;
 }
 
 /* Vídeo */
+.video {
+    margin: 30px auto 0;
+    text-align: center;
+}
+
 .video video {
     height: auto;
-    width: 150px;
-    border-radius: 20px;
+    width: min(90vw, 260px);
+    border-radius: 22px;
     overflow: hidden;
     object-fit: cover;
-
+    box-shadow: 0 10px 22px rgba(146, 68, 90, 0.2);
 }
 
 .mesa {
     text-align: center;
-    padding-right: 50px;
+    padding-right: 0;
+    margin-top: 12px;
 }
 
 .titulo {
     font-family: 'Sour Gummy';
-    margin-top: 100px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: clamp(2.1rem, 4vw, 3.5rem);
+    line-height: 1.1;
 }
 
 .sobre-mim {

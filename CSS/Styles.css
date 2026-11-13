@@ -20,14 +20,14 @@
     border-radius: 10px;
     text-align: center;
     position: fixed;
-    left: 40px;
-    width: 100px;
-    height: 40px;
-    font-size: 17px;
+    left: 125px;
+    width: 200px;
+    height: 70px;
     margin-top: 10px;
     padding-top: 2px;
     font-family: 'Pacifico', cursive;
     border: 1px solid var(--cor-texto-menu-visitado);
+    font-size: 25px;
 }
 
 .botao a {
@@ -114,11 +114,6 @@ h2 {
     text-align: center;
 }
 
-.robo {
-    margin: 30px;
-    text-align: center;
-    width: 100%;
-}
 
 /* Menu */
 #menu ul {
@@ -169,58 +164,16 @@ h2 {
     color: var(--cor-texto-menu-ativo);
 }
 
-/* Tipografia */
-article {
-    color: var(--cor-texto-artigo);
-    font-family: cursive;
-    font-size: 20px;
-    font-style: normal;
-    text-align: center;
-    background: rgba(255, 255, 255, 0.12);
-    border-radius: 18px;
-    padding: 20px 18px;
-    margin-top: 30px;
-}
-
-article h2 {
-    margin-top: 0;
-}
-
-/* Tabelas */
-.robo_table {
-    background-color: rgba(255, 255, 255, 0.35);
-    border-radius: 18px;
-    font-family: cursive;
-    margin: 35px auto 0;
-    padding: 20px 18px;
-    width: min(90%, 560px);
-    text-align: center;
-    border-collapse: collapse;
-    color: var(--cor-tabela);
-    box-sizing: border-box;
-    table-layout: fixed;
-    box-shadow: 0 8px 20px rgba(211, 98, 113, 0.08);
-}
-
-th,
-td {
-    color: var(--cor-tabela);
-    text-align: cent
-    ,er;
-    border: 1px solid rgba(199, 97, 97, 0.65);
-    padding: 8px 10px;
-    word-wrap: break-word;
-}
-
 /* Vídeo */
 .video {
     margin: 30px auto 0;
     text-align: center;
 }
 
-.video video {
+.video video,
+.video img {
     height: auto;
-    width: min(90vw, 260px);
+    width: min(90vw, 400px);
     border-radius: 22px;
     overflow: hidden;
     object-fit: cover;
